@@ -14,10 +14,12 @@
   "content_scripts": [
     {
       "matches": [
-        "https://leetcode.com/*"
+        "https://leetcode.com/*",
+        "https://www.leetcode.com/*"
       ],
       "js": [
-        "content.js"
+        "content.js",
+        "dist/index.js"
       ],
       "run_at": "document_idle"
     }
@@ -28,7 +30,8 @@
         "dist/*"
       ],
       "matches": [
-        "https://leetcode.com/*"
+        "https://leetcode.com/*",
+        "https://www.leetcode.com/*"
       ]
     }
   ]
